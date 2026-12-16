@@ -1,5 +1,8 @@
 """The Funniest One-Line Text From Your Cat at 3 A.M.
 
+Revised after reading the line aloud: the trailing paw-typed apology
+stays, because it lands the joke in the cat's own voice.
+
 The line is written like a real 3 A.M. cat text: lowercase, urgent,
 and bureaucratically over-organised about things that are not
 emergencies. The cat has called an "emergency meeting in kitchen"
